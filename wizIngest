@@ -1,6 +1,6 @@
 {
-  "id": "qa-delete-test-0001",
-  "createdAt": "2026-12-08T00:00:00.000000000Z",
+  "id": "qa-delete-test-0002",
+  "createdAt": "2026-12-09T00:00:00.000000000Z",
   "createdBy": {
     "serviceAccount": {
       "id": "foobar"
@@ -44,6 +44,18 @@
             "severity": "LOW",
             "fixedVersion": "4.3-14ubuntu1.4+esm1",
             "source": "https://ubuntu.com/security/CVE-2019-18276"
+          },
+          {
+            "name": "CVE-2016-9401",
+            "severity": "LOW",
+            "fixedVersion": "4.3-14ubuntu1.4+esm2",
+            "source": "https://ubuntu.com/security/CVE-2016-9401"
+          },
+          {
+            "name": "CVE-2022-3715",
+            "severity": "MEDIUM",
+            "fixedVersion": "4.3-14ubuntu1.4+esm3",
+            "source": "https://ubuntu.com/security/CVE-2022-3715"
           }
         ],
         "failedPolicyMatches": []
@@ -55,8 +67,20 @@
           {
             "name": "CVE-2016-5011",
             "severity": "LOW",
-            "fixedVersion": "2.27.1-6ubuntu3.10+esm2",
+            "fixedVersion": "2.27.1-6ubuntu3.10+esm1",
             "source": "https://ubuntu.com/security/CVE-2016-5011"
+          },
+          {
+            "name": "CVE-2021-37600",
+            "severity": "LOW",
+            "fixedVersion": "2.27.1-6ubuntu3.10+esm2",
+            "source": "https://ubuntu.com/security/CVE-2021-37600"
+          },
+          {
+            "name": "CVE-2022-0563",
+            "severity": "LOW",
+            "fixedVersion": "2.27.1-6ubuntu3.10+esm3",
+            "source": "https://ubuntu.com/security/CVE-2022-0563"
           }
         ],
         "failedPolicyMatches": []
@@ -68,8 +92,20 @@
           {
             "name": "CVE-2021-39537",
             "severity": "LOW",
-            "fixedVersion": "6.0+20160213-1ubuntu1+esm2",
+            "fixedVersion": "6.0+20160213-1ubuntu1+esm1",
             "source": "https://ubuntu.com/security/CVE-2021-39537"
+          },
+          {
+            "name": "CVE-2017-10685",
+            "severity": "LOW",
+            "fixedVersion": "6.0+20160213-1ubuntu1+esm2",
+            "source": "https://people.canonical.com/~ubuntu-security/cve/CVE-2017-10685.html"
+          },
+          {
+            "name": "CVE-2017-11112",
+            "severity": "LOW",
+            "fixedVersion": "6.0+20160213-1ubuntu1+esm3",
+            "source": "https://ubuntu.com/security/CVE-2017-11112"
           }
         ],
         "failedPolicyMatches": []
@@ -84,8 +120,8 @@
       "vulnerabilities": {
         "criticalCount": 0,
         "highCount": 0,
-        "mediumCount": 0,
-        "lowCount": 3,
+        "mediumCount": 1,
+        "lowCount": 8,
         "infoCount": 0
       },
       "secrets": {
