@@ -1,0 +1,100 @@
+{
+  "id": "qa-delete-test-0001",
+  "createdAt": "2026-12-08T00:00:00.000000000Z",
+  "createdBy": {
+    "serviceAccount": {
+      "id": "foobar"
+    },
+    "user": null
+  },
+  "status": {
+    "state": "SUCCESS",
+    "verdict": "PASSED_BY_POLICY",
+    "details": null
+  },
+  "policies": [
+    {
+      "id": "164971ff-b937-4378-bab9-b70893befaf3",
+      "name": "Default vulnerabilities policy",
+      "description": "Default built-in policy",
+      "builtin": true,
+      "params": {
+        "__typename": "CICDScanPolicyParamsVulnerabilities",
+        "severity": "CRITICAL",
+        "packageCountThreshold": 1,
+        "ignoreUnfixed": true,
+        "packageAllowList": []
+      }
+    }
+  ],
+  "outdatedPolicies": [],
+  "scanOriginResource": {
+    "__typename": "CICDScanOriginContainerImage",
+    "name": "ubuntu:xenial"
+  },
+  "result": {
+    "__typename": "CICDDiskScanResult",
+    "osPackages": [
+      {
+        "name": "bash",
+        "version": "4.3-14ubuntu1.4",
+        "vulnerabilities": [
+          {
+            "name": "CVE-2019-18276",
+            "severity": "LOW",
+            "fixedVersion": "4.3-14ubuntu1.4+esm1",
+            "source": "https://ubuntu.com/security/CVE-2019-18276"
+          }
+        ],
+        "failedPolicyMatches": []
+      },
+      {
+        "name": "libblkid1",
+        "version": "2.27.1-6ubuntu3.10",
+        "vulnerabilities": [
+          {
+            "name": "CVE-2016-5011",
+            "severity": "LOW",
+            "fixedVersion": "2.27.1-6ubuntu3.10+esm2",
+            "source": "https://ubuntu.com/security/CVE-2016-5011"
+          }
+        ],
+        "failedPolicyMatches": []
+      },
+      {
+        "name": "libtinfo5",
+        "version": "6.0+20160213-1ubuntu1",
+        "vulnerabilities": [
+          {
+            "name": "CVE-2021-39537",
+            "severity": "LOW",
+            "fixedVersion": "6.0+20160213-1ubuntu1+esm2",
+            "source": "https://ubuntu.com/security/CVE-2021-39537"
+          }
+        ],
+        "failedPolicyMatches": []
+      }
+    ],
+    "libraries": [],
+    "applications": [],
+    "cpes": [],
+    "secrets": null,
+    "failedPolicyMatches": [],
+    "analytics": {
+      "vulnerabilities": {
+        "criticalCount": 0,
+        "highCount": 0,
+        "mediumCount": 0,
+        "lowCount": 3,
+        "infoCount": 0
+      },
+      "secrets": {
+        "cloudKeyCount": 0,
+        "gitCredentialCount": 0,
+        "dbConnectionStringCount": 0,
+        "privateKeyCount": 0,
+        "passwordCount": 0
+      }
+    }
+  }
+}
